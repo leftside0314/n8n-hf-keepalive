@@ -13,4 +13,4 @@ jobs:
     steps:
       - name: Call HF Health Check
         run: |
-          curl -L "https://enzochen0314-n8n-free.hf.space/webhook/hf_health_check"
+          curl -I https://enzochen0314-n8n-free.hf.space
